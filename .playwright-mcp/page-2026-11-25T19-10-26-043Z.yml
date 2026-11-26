@@ -1,0 +1,438 @@
+- generic [ref=e2]:
+  - link "Skip to content" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e4]:
+    - navigation "Primary" [ref=e6]:
+      - link "Pushpakumaran, back to top" [ref=e7] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=e8]: LP
+        - generic [ref=e10]: Pushpakumaran
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - link "Home" [ref=e13] [cursor=pointer]:
+            - /url: "#home"
+        - listitem [ref=e15]:
+          - link "About Me" [ref=e16] [cursor=pointer]:
+            - /url: "#about"
+        - listitem [ref=e17]:
+          - link "Skills" [ref=e18] [cursor=pointer]:
+            - /url: "#skills"
+        - listitem [ref=e19]:
+          - link "Projects" [ref=e20] [cursor=pointer]:
+            - /url: "#projects"
+        - listitem [ref=e21]:
+          - link "Experience" [ref=e22] [cursor=pointer]:
+            - /url: "#experience"
+        - listitem [ref=e23]:
+          - link "Contact Me" [ref=e24] [cursor=pointer]:
+            - /url: "#contact"
+  - main [ref=e25]:
+    - region "Hello, I’m Pushpakumaran." [ref=e26]:
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - paragraph [ref=e29]: WELCOME TO MY WORLD
+          - heading "Hello, I’m Pushpakumaran." [level=1] [ref=e31]:
+            - generic [ref=e32]: Hello, I’m
+            - generic [ref=e33]: Pushpakumaran.
+          - generic [ref=e34]:
+            - paragraph [ref=e35]: Full-Stack Developer
+            - paragraph [ref=e36]: UI/UX Designer & Creative Developer
+          - paragraph [ref=e37]: I design and build modern web applications end to end, from interfaces people enjoy using to the APIs and databases that keep them running. I care about solving real problems with clean code and thoughtful design.
+          - generic [ref=e38]:
+            - link "Explore My Projects" [ref=e39] [cursor=pointer]:
+              - /url: "#projects"
+            - link "Contact Me" [ref=e42] [cursor=pointer]:
+              - /url: "#contact"
+          - paragraph [aria-hidden] [ref=e46]: CREATIVITY MEETS CODE
+        - generic [ref=e53]:
+          - img "3D avatar of P.L. Pushpakumaran in a black suit and purple tie, standing on a glowing neon platform" [ref=e65]
+          - generic [ref=e67]:
+            - paragraph [ref=e68]: P.L. Pushpakumaran
+            - paragraph [ref=e69]: Full-Stack Developer
+            - paragraph [ref=e70]: Sri Lanka
+    - region "A developer with a designer's eye" [ref=e74]:
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - paragraph [ref=e77]: About me
+          - heading "A developer with a designer's eye" [level=2] [ref=e79]
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - paragraph [ref=e83]: I'm a Computer Science undergraduate at the University of Ruhuna, Sri Lanka, and a full-stack developer who enjoys owning a product from the first sketch to the deployed build.
+            - paragraph [ref=e85]: "My journey started with curiosity about how websites work and grew into building complete platforms: freelancer collaboration tools, restaurant ordering systems, crime investigation dashboards and mobile apps. Along the way I learned to move comfortably between React on the frontend and Laravel, Spring Boot or FastAPI on the backend."
+            - paragraph [ref=e87]: Outside of code I spend time on UI/UX and graphic design, and behind a camera. Photography taught me composition and light, and both find their way into the interfaces I build. What drives me is turning a messy, real-world problem into a product that feels simple to use.
+            - generic [ref=e88]:
+              - heading "What I’m into" [level=3] [ref=e89]
+              - list [ref=e90]:
+                - listitem [ref=e91]: Full-Stack Development
+                - listitem [ref=e92]: UI/UX Design
+                - listitem [ref=e93]: Graphic Design
+                - listitem [ref=e94]: Photography
+                - listitem [ref=e95]: Creative Technology
+          - generic [ref=e96]:
+            - list [ref=e97]:
+              - listitem [ref=e98]:
+                - generic [ref=e99]:
+                  - paragraph [ref=e100]: "4"
+                  - paragraph [ref=e101]: Featured projects developed
+              - listitem [ref=e102]:
+                - generic [ref=e103]:
+                  - paragraph [ref=e104]: "27"
+                  - paragraph [ref=e105]: Technologies in my toolkit
+              - listitem [ref=e106]:
+                - generic [ref=e107]:
+                  - paragraph [ref=e108]: Intern
+                  - paragraph [ref=e109]: Software engineering at ITSFEO Technologies
+            - generic [ref=e116]:
+              - paragraph [ref=e117]: Education
+              - paragraph [ref=e118]: Bachelor of Computer Science, University of Ruhuna
+    - region "The elements I build with" [ref=e119]:
+      - generic [ref=e120]:
+        - generic [ref=e121]:
+          - paragraph [ref=e122]: Technical skills
+          - heading "The elements I build with" [level=2] [ref=e124]
+          - paragraph [ref=e125]: The languages, frameworks and tools I use to take products from design to deployment.
+        - generic [ref=e126]:
+          - article [ref=e128]:
+            - generic [ref=e129]:
+              - generic [ref=e134]:
+                - heading "Frontend" [level=3] [ref=e135]
+                - paragraph [ref=e136]: Interfaces for web and mobile
+              - generic "8 technologies" [ref=e137]: "8"
+            - list [ref=e138]:
+              - listitem [ref=e139]:
+                - generic [ref=e140]:
+                  - generic [aria-hidden] [ref=e141]: "01"
+                  - generic [aria-hidden] [ref=e142]: Re
+                  - generic [ref=e143]: React
+              - listitem [ref=e144]:
+                - generic [ref=e145]:
+                  - generic [aria-hidden] [ref=e146]: "02"
+                  - generic [aria-hidden] [ref=e147]: Rn
+                  - generic [ref=e148]: React Native
+              - listitem [ref=e149]:
+                - generic [ref=e150]:
+                  - generic [aria-hidden] [ref=e151]: "03"
+                  - generic [aria-hidden] [ref=e152]: Fl
+                  - generic [ref=e153]: Flutter
+              - listitem [ref=e154]:
+                - generic [ref=e155]:
+                  - generic [aria-hidden] [ref=e156]: "04"
+                  - generic [aria-hidden] [ref=e157]: Js
+                  - generic [ref=e158]: JavaScript
+              - listitem [ref=e159]:
+                - generic [ref=e160]:
+                  - generic [aria-hidden] [ref=e161]: "05"
+                  - generic [aria-hidden] [ref=e162]: Ts
+                  - generic [ref=e163]: TypeScript
+              - listitem [ref=e164]:
+                - generic [ref=e165]:
+                  - generic [aria-hidden] [ref=e166]: "06"
+                  - generic [aria-hidden] [ref=e167]: Ht
+                  - generic [ref=e168]: HTML5
+              - listitem [ref=e169]:
+                - generic [ref=e170]:
+                  - generic [aria-hidden] [ref=e171]: "07"
+                  - generic [aria-hidden] [ref=e172]: Cs
+                  - generic [ref=e173]: CSS3
+              - listitem [ref=e174]:
+                - generic [ref=e175]:
+                  - generic [aria-hidden] [ref=e176]: "08"
+                  - generic [aria-hidden] [ref=e177]: Tw
+                  - generic [ref=e178]: Tailwind CSS
+          - article [ref=e180]:
+            - generic [ref=e181]:
+              - generic [ref=e186]:
+                - heading "Backend" [level=3] [ref=e187]
+                - paragraph [ref=e188]: APIs, services and business logic
+              - generic "7 technologies" [ref=e189]: "7"
+            - list [ref=e190]:
+              - listitem [ref=e191]:
+                - generic [ref=e192]:
+                  - generic [aria-hidden] [ref=e193]: "09"
+                  - generic [aria-hidden] [ref=e194]: Lv
+                  - generic [ref=e195]: Laravel
+              - listitem [ref=e196]:
+                - generic [ref=e197]:
+                  - generic [aria-hidden] [ref=e198]: "10"
+                  - generic [aria-hidden] [ref=e199]: Sb
+                  - generic [ref=e200]: Spring Boot
+              - listitem [ref=e201]:
+                - generic [ref=e202]:
+                  - generic [aria-hidden] [ref=e203]: "11"
+                  - generic [aria-hidden] [ref=e204]: Nd
+                  - generic [ref=e205]: Node.js
+              - listitem [ref=e206]:
+                - generic [ref=e207]:
+                  - generic [aria-hidden] [ref=e208]: "12"
+                  - generic [aria-hidden] [ref=e209]: Ex
+                  - generic [ref=e210]: Express.js
+              - listitem [ref=e211]:
+                - generic [ref=e212]:
+                  - generic [aria-hidden] [ref=e213]: "13"
+                  - generic [aria-hidden] [ref=e214]: Py
+                  - generic [ref=e215]: Python
+              - listitem [ref=e216]:
+                - generic [ref=e217]:
+                  - generic [aria-hidden] [ref=e218]: "14"
+                  - generic [aria-hidden] [ref=e219]: Fa
+                  - generic [ref=e220]: FastAPI
+              - listitem [ref=e221]:
+                - generic [ref=e222]:
+                  - generic [aria-hidden] [ref=e223]: "15"
+                  - generic [aria-hidden] [ref=e224]: Jv
+                  - generic [ref=e225]: Java
+          - article [ref=e227]:
+            - generic [ref=e228]:
+              - generic [ref=e234]:
+                - heading "Database" [level=3] [ref=e235]
+                - paragraph [ref=e236]: Relational, document and realtime data
+              - generic "5 technologies" [ref=e237]: "5"
+            - list [ref=e238]:
+              - listitem [ref=e239]:
+                - generic [ref=e240]:
+                  - generic [aria-hidden] [ref=e241]: "16"
+                  - generic [aria-hidden] [ref=e242]: Pg
+                  - generic [ref=e243]: PostgreSQL
+              - listitem [ref=e244]:
+                - generic [ref=e245]:
+                  - generic [aria-hidden] [ref=e246]: "17"
+                  - generic [aria-hidden] [ref=e247]: My
+                  - generic [ref=e248]: MySQL
+              - listitem [ref=e249]:
+                - generic [ref=e250]:
+                  - generic [aria-hidden] [ref=e251]: "18"
+                  - generic [aria-hidden] [ref=e252]: Mg
+                  - generic [ref=e253]: MongoDB
+              - listitem [ref=e254]:
+                - generic [ref=e255]:
+                  - generic [aria-hidden] [ref=e256]: "19"
+                  - generic [aria-hidden] [ref=e257]: Fb
+                  - generic [ref=e258]: Firebase
+              - listitem [ref=e259]:
+                - generic [ref=e260]:
+                  - generic [aria-hidden] [ref=e261]: "20"
+                  - generic [aria-hidden] [ref=e262]: Sp
+                  - generic [ref=e263]: Supabase
+          - article [ref=e265]:
+            - generic [ref=e266]:
+              - generic [ref=e270]:
+                - heading "Tools & Technologies" [level=3] [ref=e271]
+                - paragraph [ref=e272]: Shipping, collaborating and designing
+              - generic "7 technologies" [ref=e273]: "7"
+            - list [ref=e274]:
+              - listitem [ref=e275]:
+                - generic [ref=e276]:
+                  - generic [aria-hidden] [ref=e277]: "21"
+                  - generic [aria-hidden] [ref=e278]: Gt
+                  - generic [ref=e279]: Git
+              - listitem [ref=e280]:
+                - generic [ref=e281]:
+                  - generic [aria-hidden] [ref=e282]: "22"
+                  - generic [aria-hidden] [ref=e283]: Gh
+                  - generic [ref=e284]: GitHub
+              - listitem [ref=e285]:
+                - generic [ref=e286]:
+                  - generic [aria-hidden] [ref=e287]: "23"
+                  - generic [aria-hidden] [ref=e288]: Dk
+                  - generic [ref=e289]: Docker
+              - listitem [ref=e290]:
+                - generic [ref=e291]:
+                  - generic [aria-hidden] [ref=e292]: "24"
+                  - generic [aria-hidden] [ref=e293]: Vs
+                  - generic [ref=e294]: VS Code
+              - listitem [ref=e295]:
+                - generic [ref=e296]:
+                  - generic [aria-hidden] [ref=e297]: "25"
+                  - generic [aria-hidden] [ref=e298]: Fg
+                  - generic [ref=e299]: Figma
+              - listitem [ref=e300]:
+                - generic [ref=e301]:
+                  - generic [aria-hidden] [ref=e302]: "26"
+                  - generic [aria-hidden] [ref=e303]: Pm
+                  - generic [ref=e304]: Postman
+              - listitem [ref=e305]:
+                - generic [ref=e306]:
+                  - generic [aria-hidden] [ref=e307]: "27"
+                  - generic [aria-hidden] [ref=e308]: Aw
+                  - generic [ref=e309]: AWS
+    - region "Things I've designed and built" [ref=e310]:
+      - generic [ref=e311]:
+        - generic [ref=e312]:
+          - paragraph [ref=e313]: Featured projects
+          - heading "Things I've designed and built" [level=2] [ref=e315]
+          - paragraph [ref=e316]: Full-stack products covering collaboration, commerce, investigation tooling and mobile.
+        - list [ref=e317]:
+          - listitem [ref=e318]:
+            - article [ref=e319]:
+              - generic [ref=e320]:
+                - generic [aria-hidden]: "01"
+              - generic [ref=e352]:
+                - paragraph [ref=e353]: Freelancer collaboration platform
+                - heading "TeamForge" [level=3] [ref=e354]
+                - paragraph [ref=e355]: A full-stack platform that connects freelancers and clients, with shared project spaces, communication and workflow management in one place.
+                - list "TeamForge technology stack" [ref=e356]:
+                  - listitem [ref=e357]: React
+                  - listitem [ref=e358]: TypeScript
+                  - listitem [ref=e359]: Laravel
+                  - listitem [ref=e360]: PostgreSQL
+                - generic [ref=e361]:
+                  - link "TeamForge source code on GitHub (repository link coming soon)" [disabled] [ref=e362]: GitHub
+                  - link "TeamForge live demo (live demo coming soon)" [disabled] [ref=e365]: Live demo
+          - listitem [ref=e370]:
+            - article [ref=e371]:
+              - generic [ref=e372]:
+                - generic [aria-hidden]: "02"
+              - generic [ref=e390]:
+                - paragraph [ref=e391]: Restaurant ordering & management platform
+                - heading "Burger Theory" [level=3] [ref=e392]
+                - paragraph [ref=e393]: A restaurant platform with a modern customer storefront, online food ordering and a comprehensive admin dashboard for menus and orders.
+                - list "Burger Theory technology stack" [ref=e394]:
+                  - listitem [ref=e395]: React
+                  - listitem [ref=e396]: Laravel
+                  - listitem [ref=e397]: PostgreSQL
+                  - listitem [ref=e398]: Stripe
+                - generic [ref=e399]:
+                  - link "Burger Theory source code on GitHub (repository link coming soon)" [disabled] [ref=e400]: GitHub
+                  - link "Burger Theory live demo (live demo coming soon)" [disabled] [ref=e403]: Live demo
+          - listitem [ref=e408]:
+            - article [ref=e409]:
+              - generic [ref=e410]:
+                - generic [aria-hidden]: "03"
+              - generic [ref=e433]:
+                - paragraph [ref=e434]: Crime investigation data intelligence system
+                - heading "CrimeLink Analyzer" [level=3] [ref=e435]
+                - paragraph [ref=e436]: An investigation platform featuring call record analysis, facial recognition, safety zone visualization and investigative data management.
+                - list "CrimeLink Analyzer technology stack" [ref=e437]:
+                  - listitem [ref=e438]: React
+                  - listitem [ref=e439]: Spring Boot
+                  - listitem [ref=e440]: Python
+                  - listitem [ref=e441]: FastAPI
+                  - listitem [ref=e442]: PostgreSQL
+                - generic [ref=e443]:
+                  - link "CrimeLink Analyzer source code on GitHub (repository link coming soon)" [disabled] [ref=e444]: GitHub
+                  - link "CrimeLink Analyzer live demo (live demo coming soon)" [disabled] [ref=e447]: Live demo
+          - listitem [ref=e452]:
+            - article [ref=e453]:
+              - generic [ref=e454]:
+                - generic [aria-hidden]: "04"
+              - generic [ref=e474]:
+                - paragraph [ref=e475]: Pet care management application
+                - heading "PetCare" [level=3] [ref=e476]
+                - paragraph [ref=e477]: A pet management platform for pet profiles, health information and reminders, with related services available across mobile and web.
+                - list "PetCare technology stack" [ref=e478]:
+                  - listitem [ref=e479]: Flutter
+                  - listitem [ref=e480]: React
+                  - listitem [ref=e481]: Azure Functions
+                  - listitem [ref=e482]: Azure SQL
+                - generic [ref=e483]:
+                  - link "PetCare source code on GitHub (repository link coming soon)" [disabled] [ref=e484]: GitHub
+                  - link "PetCare live demo (live demo coming soon)" [disabled] [ref=e487]: Live demo
+    - region "Where I've been learning and working" [ref=e492]:
+      - generic [ref=e494]:
+        - generic [ref=e495]:
+          - paragraph [ref=e496]: Experience & education
+          - heading "Where I've been learning and working" [level=2] [ref=e499]
+        - list [ref=e500]:
+          - listitem [ref=e502]:
+            - article [ref=e507]:
+              - paragraph [ref=e508]: Work
+              - heading "Intern Software Engineer" [level=3] [ref=e509]
+              - paragraph [ref=e510]: ITSFEO Technologies (Pvt) Ltd
+              - paragraph [ref=e511]: Working with a professional engineering team on production software and contributing across the stack.
+          - listitem [ref=e512]:
+            - article [ref=e517]:
+              - paragraph [ref=e518]: Education
+              - heading "Bachelor of Computer Science" [level=3] [ref=e519]
+              - paragraph [ref=e520]: University of Ruhuna, Sri Lanka
+              - paragraph [ref=e521]: Studying software engineering, algorithms, databases and human-computer interaction, and applying them in full-stack projects.
+    - region "Let’s Build Something Amazing Together" [ref=e522]:
+      - generic [ref=e524]:
+        - generic [ref=e525]:
+          - paragraph [ref=e526]: Contact me
+          - heading "Let’s Build Something Amazing Together" [level=2] [ref=e528]
+          - paragraph [ref=e529]: Have a project in mind, a role to fill or just want to talk about design and code? Send me a message and I’ll get back to you.
+          - list [ref=e530]:
+            - listitem [ref=e531]:
+              - link "Email your.email@example.com" [ref=e532] [cursor=pointer]:
+                - /url: mailto:your.email@example.com
+                - generic [ref=e537]:
+                  - generic [ref=e538]: Email
+                  - generic [ref=e539]: your.email@example.com
+            - listitem [ref=e540]:
+              - generic "Link coming soon" [ref=e541]:
+                - generic [ref=e545]:
+                  - generic [ref=e546]: GitHub
+                  - generic [ref=e547]: Coming soon
+            - listitem [ref=e548]:
+              - generic "Link coming soon" [ref=e549]:
+                - generic [ref=e553]:
+                  - generic [ref=e554]: LinkedIn
+                  - generic [ref=e555]: Coming soon
+        - form "Contact form" [ref=e557]:
+          - generic [ref=e558]:
+            - generic [ref=e559]:
+              - generic [ref=e560]: Name
+              - textbox "Name" [ref=e561]:
+                - /placeholder: Your name
+            - generic [ref=e562]:
+              - generic [ref=e563]: Email
+              - textbox "Email" [ref=e564]:
+                - /placeholder: you@example.com
+          - generic [ref=e565]:
+            - generic [ref=e566]: Subject
+            - textbox "Subject" [ref=e567]:
+              - /placeholder: What would you like to talk about?
+          - generic [ref=e568]:
+            - generic [ref=e569]: Message
+            - textbox "Message" [ref=e570]:
+              - /placeholder: Tell me a little about your project or idea
+          - generic [ref=e571]:
+            - button "Send message" [ref=e572]
+            - paragraph [ref=e576]: Opens your email app with the message ready to send.
+  - contentinfo [ref=e577]:
+    - generic [ref=e579]:
+      - generic [ref=e580]:
+        - link "Pushpakumaran, back to top" [ref=e581] [cursor=pointer]:
+          - /url: "#home"
+          - generic [ref=e582]: LP
+          - generic [ref=e584]: Pushpakumaran
+        - paragraph [ref=e585]: Full-Stack Developer and UI/UX Designer & Creative Developer, building modern web products from Sri Lanka.
+      - navigation "Footer" [ref=e586]:
+        - heading "Quick links" [level=2] [ref=e587]
+        - list [ref=e588]:
+          - listitem [ref=e589]:
+            - link "Home" [ref=e590] [cursor=pointer]:
+              - /url: "#home"
+          - listitem [ref=e591]:
+            - link "About Me" [ref=e592] [cursor=pointer]:
+              - /url: "#about"
+          - listitem [ref=e593]:
+            - link "Skills" [ref=e594] [cursor=pointer]:
+              - /url: "#skills"
+          - listitem [ref=e595]:
+            - link "Projects" [ref=e596] [cursor=pointer]:
+              - /url: "#projects"
+          - listitem [ref=e597]:
+            - link "Experience" [ref=e598] [cursor=pointer]:
+              - /url: "#experience"
+          - listitem [ref=e599]:
+            - link "Contact Me" [ref=e600] [cursor=pointer]:
+              - /url: "#contact"
+      - generic [ref=e601]:
+        - heading "Connect" [level=2] [ref=e602]
+        - list [ref=e603]:
+          - listitem [ref=e604]:
+            - link "Email" [ref=e605] [cursor=pointer]:
+              - /url: mailto:your.email@example.com
+          - listitem [ref=e609]:
+            - link "GitHub (coming soon)" [disabled] [ref=e610]
+          - listitem [ref=e613]:
+            - link "LinkedIn (coming soon)" [disabled] [ref=e614]
+    - generic [ref=e617]:
+      - paragraph [ref=e618]: © 2026 P.L. Pushpakumaran. All rights reserved.
+      - paragraph [ref=e619]:
+        - text: Designed & Developed with
+        - img "love" [ref=e620]: ❤️
+        - text: by Pushpakumaran
+      - link "Back to top" [ref=e621] [cursor=pointer]:
+        - /url: "#home"

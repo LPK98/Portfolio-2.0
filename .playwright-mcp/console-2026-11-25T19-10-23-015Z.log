@@ -1,0 +1,75 @@
+[    2062ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:15802
+[  337979ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:15802
+[  359845ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:15802
+[  490791ms] ReferenceError: index is not defined
+    at ProjectCard (http://localhost:5179/src/components/sections/Projects.tsx?t=1795634313499:95:6)
+    at Object.react_stack_bottom_frame (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:14139:12)
+    at renderWithHooks (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:4397:19)
+    at updateFunctionComponent (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:5772:16)
+    at beginWork (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:6388:20)
+    at runWithFiberInDEV (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:941:66)
+    at performUnitOfWork (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9145:92)
+    at workLoopSync (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9041:37)
+    at renderRootSync (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9025:6)
+    at performWorkOnRoot (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:8712:27)
+[  490783ms] [WARNING] %s
+
+%s
+ An error occurred in the <ProjectCard> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5179/@vite/client:364
+[  503363ms] ReferenceError: number is not defined
+    at ProjectCover (http://localhost:5179/src/components/sections/ProjectCover.tsx?t=1795634326218:219:14)
+    at Object.react_stack_bottom_frame (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:14139:12)
+    at renderWithHooks (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:4397:19)
+    at updateFunctionComponent (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:5772:16)
+    at beginWork (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:6388:20)
+    at runWithFiberInDEV (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:941:66)
+    at performUnitOfWork (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9145:92)
+    at workLoopSync (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9041:37)
+    at renderRootSync (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9025:6)
+    at performWorkOnRoot (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:8712:27)
+[  503356ms] [WARNING] %s
+
+%s
+ An error occurred in the <ProjectCover> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5179/@vite/client:364
+[  524907ms] ReferenceError: availableSocialLinks is not defined
+    at Footer (http://localhost:5179/src/components/layout/Footer.tsx?t=1795634347743:90:17)
+    at Object.react_stack_bottom_frame (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:14139:12)
+    at renderWithHooks (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:4397:19)
+    at updateFunctionComponent (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:5772:16)
+    at beginWork (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:6388:20)
+    at runWithFiberInDEV (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:941:66)
+    at performUnitOfWork (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9145:92)
+    at workLoopSync (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9041:37)
+    at renderRootSync (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9025:6)
+    at performWorkOnRoot (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:8712:27)
+[  524906ms] [WARNING] %s
+
+%s
+ An error occurred in the <Footer> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5179/@vite/client:364
+[  525980ms] ReferenceError: availableSocialLinks is not defined
+    at Contact (http://localhost:5179/src/components/sections/Contact.tsx?t=1795634348599:143:17)
+    at Object.react_stack_bottom_frame (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:14139:12)
+    at renderWithHooks (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:4397:19)
+    at updateFunctionComponent (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:5772:16)
+    at beginWork (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:6388:20)
+    at runWithFiberInDEV (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:941:66)
+    at performUnitOfWork (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9145:92)
+    at workLoopSync (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9041:37)
+    at renderRootSync (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:9025:6)
+    at performWorkOnRoot (http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:8712:27)
+[  525976ms] [WARNING] %s
+
+%s
+ An error occurred in the <Contact> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5179/@vite/client:364
+[  642851ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:15802
+[  809014ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:15802
+[  974243ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:15802
+[  977654ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:15802
+[  980652ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:15802
+[  983954ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:15802
+[  986887ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:15802
+[  989522ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5179/node_modules/.vite/deps/react-dom_client.js?v=f426123f:15802
