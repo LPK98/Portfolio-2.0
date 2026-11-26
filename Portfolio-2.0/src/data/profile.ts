@@ -19,8 +19,7 @@ export const profile = {
   heroIntro:
     'I design and build modern web applications end to end, from interfaces people enjoy using to the APIs and databases that keep them running. I care about solving real problems with clean code and thoughtful design.',
 
-  /** TODO: replace the placeholder email with your own address. */
-  email: 'your.email@example.com',
+  email: 'lalpushpakumara575@gmail.com',
   /** e.g. 'https://github.com/your-username' (empty = shown as "coming soon") */
   github: '',
   /** e.g. 'https://www.linkedin.com/in/your-profile' (empty = shown as "coming soon") */

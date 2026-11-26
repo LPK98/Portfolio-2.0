@@ -1,4 +1,10 @@
 import medibillCover from '../assets/projects/medibill-dashboard.png'
+import petcareCover from '../assets/projects/petcare.jpg'
+import edulogCover from '../assets/projects/edulog.jpg'
+import chatmeCover from '../assets/projects/chatme.jpg'
+import burgerTheoryCover from '../assets/projects/burger-theory.jpg'
+import teamforgeCover from '../assets/projects/teamforge.jpg'
+import crimelinkCover from '../assets/projects/crimelink-analyzer.jpg'
 
 /**
  * Featured projects.
@@ -38,7 +44,7 @@ export const projects: Project[] = [
     tech: ['React', 'TypeScript', 'Laravel', 'PostgreSQL'],
     githubUrl: '',
     liveUrl: '',
-    motif: 'network',
+    image: teamforgeCover,
   },
   {
     id: 'burger-theory',
@@ -49,7 +55,7 @@ export const projects: Project[] = [
     tech: ['React', 'Laravel', 'PostgreSQL', 'Stripe'],
     githubUrl: '',
     liveUrl: '',
-    motif: 'layers',
+    image: burgerTheoryCover,
   },
   {
     id: 'crimelink-analyzer',
@@ -60,7 +66,7 @@ export const projects: Project[] = [
     tech: ['React', 'Spring Boot', 'Python', 'FastAPI', 'PostgreSQL'],
     githubUrl: '',
     liveUrl: '',
-    motif: 'radar',
+    image: crimelinkCover,
   },
   {
     id: 'petcare',
@@ -71,7 +77,7 @@ export const projects: Project[] = [
     tech: ['Flutter', 'React', 'Azure Functions', 'Azure SQL'],
     githubUrl: '',
     liveUrl: '',
-    motif: 'pulse',
+    image: petcareCover,
   },
   {
     id: 'chatme',
@@ -82,7 +88,7 @@ export const projects: Project[] = [
     tech: ['React Native', 'Expo', 'Firebase'],
     githubUrl: '',
     liveUrl: '',
-    motif: 'chat',
+    image: chatmeCover,
   },
   {
     id: 'medibill',
@@ -105,6 +111,6 @@ export const projects: Project[] = [
     tech: ['React', 'Spring Boot', 'Java', 'MySQL'],
     githubUrl: '',
     liveUrl: '',
-    motif: 'gradebook',
+    image: edulogCover,
   },
 ]
