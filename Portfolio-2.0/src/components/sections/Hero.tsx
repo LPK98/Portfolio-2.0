@@ -1,5 +1,5 @@
 import { motion, type Variants } from 'framer-motion'
-import { ArrowDown, Mail } from 'lucide-react'
+import { ArrowDown, Download, Mail } from 'lucide-react'
 import { profile } from '../../data/profile'
 import { AvatarStage } from './AvatarStage'
 
@@ -44,6 +44,10 @@ export function Hero() {
             <a href="#contact" className="btn btn-ghost w-full sm:w-auto">
               <Mail aria-hidden="true" className="size-4" />
               Get in touch
+            </a>
+            <a href={profile.cv.url} download={profile.cv.fileName} className="btn btn-ghost w-full sm:w-auto">
+              <Download aria-hidden="true" className="size-4" />
+              Download CV
             </a>
           </motion.div>
         </motion.div>

@@ -24,6 +24,12 @@ export const profile = {
   github: '',
   /** e.g. 'https://www.linkedin.com/in/your-profile' (empty = shown as "coming soon") */
   linkedin: '',
+
+  /** Downloadable CV. The file lives in /public; replace it there to update. */
+  cv: {
+    url: `${import.meta.env.BASE_URL}Lal_Pushpakumaran_CV.pdf`,
+    fileName: 'Lal_Pushpakumaran_CV.pdf',
+  },
 }
 
 /** A short statement; `highlight` (an exact substring of `text`) is set in purple. */
@@ -33,6 +39,17 @@ export interface StoryLine {
 }
 
 export type CreativeInterestId = 'photography' | 'uiux' | 'graphic' | 'creative-tech'
+
+/** Shared by the UI/UX Design and Graphic Design panels. */
+const BEHANCE_URL = 'https://www.behance.net/lalpushpakumara'
+
+export interface CreativeInterest {
+  id: CreativeInterestId
+  title: string
+  text: string
+  /** Optional outside link; the whole panel becomes clickable. */
+  link?: { label: string; url: string }
+}
 
 /** Content for the "Beyond the Code" (About) section. */
 export const about = {
@@ -87,9 +104,27 @@ export const about = {
   },
 
   creative: [
-    { id: 'photography', title: 'Photography', text: 'Composition and light, learned behind a camera.' },
-    { id: 'uiux', title: 'UI/UX Design', text: 'Interfaces planned around the people who use them.' },
-    { id: 'graphic', title: 'Graphic Design', text: 'Type, color and layout, on screen and off it.' },
+    {
+      id: 'photography',
+      title: 'Photography',
+      text: 'Composition and light, learned behind a camera.',
+      link: {
+        label: 'LPK Photography on Facebook',
+        url: 'https://www.facebook.com/people/LPK-Photography/61569267628384/',
+      },
+    },
+    {
+      id: 'uiux',
+      title: 'UI/UX Design',
+      text: 'Interfaces planned around the people who use them.',
+      link: { label: 'See my work on Behance', url: BEHANCE_URL },
+    },
+    {
+      id: 'graphic',
+      title: 'Graphic Design',
+      text: 'Type, color and layout, on screen and off it.',
+      link: { label: 'See my work on Behance', url: BEHANCE_URL },
+    },
     { id: 'creative-tech', title: 'Creative Technology', text: 'The space where code and design meet.' },
-  ] satisfies { id: CreativeInterestId; title: string; text: string }[],
+  ] satisfies CreativeInterest[] as CreativeInterest[],
 }

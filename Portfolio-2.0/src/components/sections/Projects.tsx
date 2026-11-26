@@ -1,11 +1,12 @@
-import { ExternalLink } from 'lucide-react'
-import type { MouseEvent } from 'react'
-import { projects, type Project } from '../../data/projects'
+import { ArrowUpRight, ExternalLink, Images, Play } from 'lucide-react'
+import { useState, type MouseEvent } from 'react'
+import { projects, type GalleryItem, type Project } from '../../data/projects'
 import { GithubIcon } from '../ui/BrandIcons'
 import { LinkButton } from '../ui/LinkButton'
 import { Reveal } from '../ui/Reveal'
 import { SectionHeading } from '../ui/SectionHeading'
 import { ProjectCover } from './ProjectCover'
+import { ProjectGallery } from './ProjectGallery'
 
 export function Projects() {
   return (
@@ -44,8 +45,21 @@ function handleSpotlight(e: MouseEvent<HTMLElement>) {
   e.currentTarget.style.setProperty('--my', `${e.clientY - rect.top}px`)
 }
 
+/** Cover label that says what the gallery holds: a demo, demos, screens or both. */
+function galleryLabel(items: GalleryItem[]) {
+  const videos = items.filter((item) => item.kind === 'video').length
+  if (videos === 0) return 'View screens'
+  if (videos === items.length) return videos === 1 ? 'Watch demo' : 'Watch demos'
+  return 'Watch demos & screens'
+}
+
 function ProjectCard({ project }: { project: Project }) {
   const hasLinks = Boolean(project.githubUrl || project.liveUrl)
+  const hasGallery = Boolean(project.gallery?.length)
+  const label = project.gallery ? galleryLabel(project.gallery) : ''
+  const hasVideo = Boolean(project.gallery?.some((item) => item.kind === 'video'))
+  const [galleryOpen, setGalleryOpen] = useState(false)
+  const cover = <ProjectCover motif={project.motif} name={project.name} image={project.image} screenshot={project.screenshot} />
 
   return (
     // The card itself is not a link, so it doesn't lift on hover; only the spotlight follows the cursor.
@@ -60,7 +74,32 @@ function ProjectCard({ project }: { project: Project }) {
         style={{ background: 'radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgb(168 85 247 / 0.16), transparent 60%)' }}
       />
 
-      <ProjectCover motif={project.motif} name={project.name} image={project.image} screenshot={project.screenshot} />
+      {hasGallery ? (
+        // The cover opens the gallery; the label sits on the image so the card keeps the same height as its neighbours.
+        <button
+          type="button"
+          onClick={() => setGalleryOpen(true)}
+          aria-label={`${label}: ${project.name}`}
+          className="relative block w-full cursor-pointer rounded-2xl text-left"
+        >
+          {cover}
+          <span className="glass glass-blur absolute bottom-3 left-3 flex items-center gap-2 rounded-full py-1.5 pl-1.5 pr-3.5 text-xs font-semibold text-white transition-[border-color,box-shadow] duration-300 group-hover:border-lilac/50 group-hover:shadow-[0_0_22px_-4px_rgb(168_85_247/0.8)] sm:text-sm">
+            <span className="grid size-6 place-items-center rounded-full bg-gradient-to-br from-violet to-neon">
+              {hasVideo ? (
+                <Play aria-hidden="true" className="ml-px size-3 fill-white text-white" />
+              ) : (
+                <Images aria-hidden="true" className="size-3.5 text-white" />
+              )}
+            </span>
+            {label}
+          </span>
+        </button>
+      ) : (
+        cover
+      )}
+      {galleryOpen && project.gallery && (
+        <ProjectGallery title={project.name} items={project.gallery} onClose={() => setGalleryOpen(false)} />
+      )}
 
       <div className="relative flex flex-1 flex-col px-2 pb-2 pt-6 sm:px-3 min-[75rem]:px-2 min-[75rem]:pb-1.5 min-[75rem]:pt-5">
         <p className="text-sm font-semibold text-lilac min-[75rem]:text-[0.8rem]">{project.tagline}</p>
@@ -82,8 +121,36 @@ function ProjectCard({ project }: { project: Project }) {
           ))}
         </ul>
 
+        {/* Projects split across several repositories get one labelled link each. */}
+        {project.repos && project.repos.length > 0 && (
+          <div className="mt-auto pt-5">
+            <div className="flex flex-wrap items-center gap-2 border-t border-white/[0.06] pt-4">
+              <span className="mr-1 inline-flex items-center gap-1.5 text-xs font-semibold text-mist">
+                <GithubIcon aria-hidden="true" className="size-4" />
+                Source code
+              </span>
+              <ul className="contents">
+                {project.repos.map((repo) => (
+                  <li key={repo.url}>
+                    <a
+                      href={repo.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${project.name} ${repo.label} source code on GitHub (opens in a new tab)`}
+                      className="inline-flex items-center gap-1 rounded-full border border-lilac/30 bg-white/[0.03] py-1.5 pl-3 pr-2.5 text-xs font-semibold text-white/90 transition-[border-color,background-color,box-shadow] duration-300 hover:border-lilac/70 hover:bg-violet/15 hover:shadow-[0_0_16px_-4px_rgb(168_85_247/0.7)] sm:text-sm min-[75rem]:text-xs"
+                    >
+                      {repo.label}
+                      <ArrowUpRight aria-hidden="true" className="size-3.5 opacity-70" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        )}
+
         {hasLinks && (
-          <div className="mt-auto flex flex-wrap gap-3 pt-7">
+          <div className={`flex flex-wrap gap-3 ${project.repos?.length ? 'pt-4' : 'mt-auto pt-7'}`}>
             <LinkButton
               href={project.githubUrl}
               variant="ghost"

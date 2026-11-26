@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { CircleAlert, MailCheck, Send } from 'lucide-react'
+import { CircleAlert, FileDown, MailCheck, Send } from 'lucide-react'
 import { useState, type ChangeEvent, type FormEvent } from 'react'
 import { profile } from '../../data/profile'
 import { availableSocialLinks } from '../../data/socials'
@@ -11,6 +11,7 @@ type FormErrors = Partial<Record<FieldName, string>>
 
 const EMPTY: FormValues = { name: '', email: '', subject: '', message: '' }
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const WHATSAPP_NUMBER = '94761664575'
 
 function validate(values: FormValues): FormErrors {
   const errors: FormErrors = {}
@@ -40,16 +41,26 @@ export function Contact() {
    */
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
+
     const found = validate(values)
     setErrors(found)
+
     if (Object.keys(found).length > 0) {
       const first = Object.keys(found)[0]
       document.getElementById(`contact-${first}`)?.focus()
       return
     }
-    const body = `${values.message.trim()}\n\n— ${values.name.trim()} (${values.email.trim()})`
-    const href = `mailto:${profile.email}?subject=${encodeURIComponent(values.subject.trim())}&body=${encodeURIComponent(body)}`
-    window.location.href = href
+
+    const whatsappMessage = `
+  Hello Lal! I contacted you through your portfolio.
+  Name: ${values.name.trim()}
+  Email: ${values.email.trim()}
+  Subject: ${values.subject.trim()}
+  Message:
+  ${values.message.trim()}
+    `
+    const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappMessage)}`
+    window.open(whatsappURL, '_blank', 'noopener,noreferrer')
     setSent(true)
   }
 
@@ -112,6 +123,21 @@ export function Contact() {
                   </li>
                 )
               })}
+              <li>
+                <a
+                  href={profile.cv.url}
+                  download={profile.cv.fileName}
+                  className="group flex items-center gap-4 rounded-2xl p-2 transition-colors hover:bg-white/[0.04]"
+                >
+                  <span className="grid size-11 shrink-0 place-items-center rounded-xl border border-lilac/25 bg-violet/10 text-lilac transition-colors duration-300 group-hover:border-lilac">
+                    <FileDown aria-hidden="true" className="size-5" />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-sm text-mist">Curriculum vitae</span>
+                    <span className="block truncate font-semibold text-white">Download my CV (PDF)</span>
+                  </span>
+                </a>
+              </li>
             </ul>
           </Reveal>
 
@@ -153,7 +179,7 @@ export function Contact() {
                   <Send aria-hidden="true" className="size-4" />
                   Send message
                 </button>
-                <p className="text-sm text-mist">Opens your email app with the message ready to send.</p>
+                <p className="text-sm text-mist">Opens your WhatsApp with the message ready to send.</p>
               </div>
 
               <AnimatePresence>
@@ -165,8 +191,12 @@ export function Contact() {
                     exit={{ opacity: 0 }}
                     className="flex items-center gap-2 rounded-xl border border-lilac/30 bg-violet/10 px-4 py-3 text-sm text-white/90"
                   >
-                    <MailCheck aria-hidden="true" className="size-4 text-lilac" />
-                    Your email app should now be open with your message. Press send there to deliver it.
+                  <MailCheck
+                    aria-hidden="true"
+                    className="size-4 text-lilac"
+                  />
+
+                  WhatsApp is opening with your message. Press send there to deliver it.
                   </motion.p>
                 )}
               </AnimatePresence>

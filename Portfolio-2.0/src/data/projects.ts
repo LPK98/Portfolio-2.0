@@ -5,6 +5,22 @@ import chatmeCover from '../assets/projects/chatme.jpg'
 import burgerTheoryCover from '../assets/projects/burger-theory.jpg'
 import teamforgeCover from '../assets/projects/teamforge.jpg'
 import crimelinkCover from '../assets/projects/crimelink-analyzer.jpg'
+import petcareDesktopVideo from '../assets/projects/Petcare/DesktopApp.mp4'
+import petcareMobileVideo from '../assets/projects/Petcare/MobileApp.mp4'
+import petcareOwner from '../assets/projects/Petcare/User.webp'
+import petcareDoctor from '../assets/projects/Petcare/Doctor.webp'
+import petcareHospital from '../assets/projects/Petcare/Hospital.png'
+import petcareAdmin from '../assets/projects/Petcare/admin.png'
+import chatmeVideo from '../assets/projects/ChatMe/ChatMe.mp4'
+import medibillVideo from '../assets/projects/MediBill/MediBill.mp4'
+import edulogAttendance from '../assets/projects/EduLog/EduLog1.png'
+import edulogGrades from '../assets/projects/EduLog/EduLog2.png'
+import edulogReports from '../assets/projects/EduLog/EduLog3.png'
+// Redacted copy: phone, date of birth, email and address are pixelated. The original is EduLog4.png.
+import edulogPdfReport from '../assets/projects/EduLog/EduLog4-redacted.png'
+import edulogAnalytics from '../assets/projects/EduLog/EduLog5.png'
+// 95 MB: works, but should be compressed before deploying (see the note in the Burger Theory entry).
+import burgerTheoryVideo from '../assets/projects/Burger/Burger.mp4'
 
 /**
  * Featured projects.
@@ -18,8 +34,21 @@ import crimelinkCover from '../assets/projects/crimelink-analyzer.jpg'
  *
  * `githubUrl` / `liveUrl`: leave as '' until you have a real link. The
  * buttons are shown as unavailable rather than pointing somewhere broken.
+ *
+ * `gallery`: optional screenshots and demo videos. When present, the card's
+ * cover opens a viewer. Items show in the order listed; the first one opens
+ * selected.
+ *
+ * `repos`: for projects split across several repositories. Each one gets its
+ * own labelled GitHub link on the card.
  */
 export type ProjectMotif = 'network' | 'layers' | 'radar' | 'pulse' | 'chat' | 'gradebook'
+
+export interface GalleryItem {
+  kind: 'image' | 'video'
+  src: string
+  title: string
+}
 
 export interface Project {
   id: string
@@ -32,6 +61,8 @@ export interface Project {
   image?: string
   screenshot?: string
   motif?: ProjectMotif
+  gallery?: GalleryItem[]
+  repos?: { label: string; url: string }[]
 }
 
 export const projects: Project[] = [
@@ -45,6 +76,7 @@ export const projects: Project[] = [
     githubUrl: '',
     liveUrl: '',
     image: teamforgeCover,
+    repos: [{ label: 'View repository', url: 'https://github.com/LPK98/TeamForge' }],
   },
   {
     id: 'burger-theory',
@@ -56,6 +88,9 @@ export const projects: Project[] = [
     githubUrl: '',
     liveUrl: '',
     image: burgerTheoryCover,
+    // TODO: replace Burger.mp4 with a compressed copy (2:19 at 1516×720; aim for 15–20 MB, H.264).
+    gallery: [{ kind: 'video', src: burgerTheoryVideo, title: 'App demo' }],
+    repos: [{ label: 'View repository', url: 'https://github.com/LPK98/Burger_Theory' }],
   },
   {
     id: 'crimelink-analyzer',
@@ -67,6 +102,7 @@ export const projects: Project[] = [
     githubUrl: '',
     liveUrl: '',
     image: crimelinkCover,
+    repos: [{ label: 'View repository', url: 'https://github.com/LPK98/CrimelinkAnalyzer_App' }],
   },
   {
     id: 'petcare',
@@ -78,6 +114,19 @@ export const projects: Project[] = [
     githubUrl: '',
     liveUrl: '',
     image: petcareCover,
+    gallery: [
+      { kind: 'video', src: petcareDesktopVideo, title: 'Desktop app demo' },
+      { kind: 'video', src: petcareMobileVideo, title: 'Mobile app demo' },
+      { kind: 'image', src: petcareOwner, title: 'Pet owner login' },
+      { kind: 'image', src: petcareDoctor, title: 'Doctor portal' },
+      { kind: 'image', src: petcareHospital, title: 'Hospital portal' },
+      { kind: 'image', src: petcareAdmin, title: 'Admin portal' },
+    ],
+    repos: [
+      { label: 'Desktop', url: 'https://github.com/LPK98/PetCare_Desktop' },
+      { label: 'Mobile', url: 'https://github.com/LPK98/PetCare_Mobile' },
+      { label: 'Backend', url: 'https://github.com/LPK98/PetCare_Backend' },
+    ],
   },
   {
     id: 'chatme',
@@ -89,6 +138,8 @@ export const projects: Project[] = [
     githubUrl: '',
     liveUrl: '',
     image: chatmeCover,
+    repos: [{ label: 'View repository', url: 'https://github.com/LPK98/ChatMe' }],
+    gallery: [{ kind: 'video', src: chatmeVideo, title: 'App demo' }],
   },
   {
     id: 'medibill',
@@ -101,6 +152,8 @@ export const projects: Project[] = [
     liveUrl: '',
     // A full scene (monitor in a hospital office), so it fills the cover rather than being framed as a window.
     image: medibillCover,
+    repos: [{ label: 'View repository', url: 'https://github.com/LPK98/Hospital-bill-system' }],
+    gallery: [{ kind: 'video', src: medibillVideo, title: 'App demo' }],
   },
   {
     id: 'edulog',
@@ -112,5 +165,13 @@ export const projects: Project[] = [
     githubUrl: '',
     liveUrl: '',
     image: edulogCover,
+    repos: [{ label: 'View repository', url: 'https://github.com/LPK98/Edulog' }],
+    gallery: [
+      { kind: 'image', src: edulogAttendance, title: 'Mark attendance' },
+      { kind: 'image', src: edulogGrades, title: 'Add grades' },
+      { kind: 'image', src: edulogReports, title: 'Grade reports' },
+      { kind: 'image', src: edulogPdfReport, title: 'PDF student report' },
+      { kind: 'image', src: edulogAnalytics, title: 'Analytics & charts' },
+    ],
   },
 ]

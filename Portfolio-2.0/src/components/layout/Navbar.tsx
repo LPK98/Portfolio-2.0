@@ -46,7 +46,7 @@ export function Navbar() {
           <Logo />
 
           {/* Right margin pulls the links in from the bar's edge on desktop. */}
-          <ul className="hidden items-center gap-1 lg:mr-10 lg:flex">
+          <ul className="hidden items-center gap-1 lg:mr-16 lg:flex xl:mr-28 2xl:mr-40">
             {navLinks.map((link) => {
               const isActive = active === link.id
               return (

@@ -1,3 +1,4 @@
+import { ArrowUpRight } from 'lucide-react'
 import { about, type CreativeInterestId } from '../../../data/profile'
 import { Reveal } from '../../ui/Reveal'
 
@@ -21,13 +22,27 @@ export function CreativeSide() {
           {about.creative.map((item, i) => (
             <li
               key={item.id}
-              className={`group border-lilac/10 p-6 transition-colors duration-500 hover:bg-violet/[0.07] active:bg-violet/[0.07] sm:p-7 ${CELL_BORDERS[i % CELL_BORDERS.length]}`}
+              className={`group relative border-lilac/10 p-6 transition-colors duration-500 hover:bg-violet/[0.07] active:bg-violet/[0.07] sm:p-7 ${CELL_BORDERS[i % CELL_BORDERS.length]}`}
             >
               <svg aria-hidden="true" viewBox="0 0 120 80" className="mb-5 h-16 w-auto overflow-visible text-lilac sm:h-20">
                 <Illustration id={item.id} />
               </svg>
               <h4 className="font-display text-lg font-bold [font-stretch:92%]">{item.title}</h4>
               <p className="mt-1 text-sm text-mist">{item.text}</p>
+              {item.link && (
+                // The ::after layer stretches the link over the whole panel, so any click on it opens the page.
+                <a
+                  href={item.link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  // The panel title keeps links with the same wording (e.g. two Behance links) distinguishable.
+                  aria-label={`${item.title}: ${item.link.label} (opens in a new tab)`}
+                  className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-lilac transition-colors after:absolute after:inset-0 after:content-[''] group-hover:text-white"
+                >
+                  {item.link.label}
+                  <ArrowUpRight aria-hidden="true" className="size-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                </a>
+              )}
             </li>
           ))}
         </ul>
