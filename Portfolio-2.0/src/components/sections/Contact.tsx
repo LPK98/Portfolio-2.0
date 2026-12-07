@@ -176,7 +176,7 @@ export function Contact() {
               </div>
 
               <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
-                <button type="submit" className="btn btn-whatsapp w-full sm:w-auto">
+                <button type="submit" className="btn btn-send w-full sm:w-auto">
                   <WhatsappIcon className="size-5" />
                   Send message
                 </button>
