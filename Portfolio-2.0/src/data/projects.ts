@@ -5,6 +5,7 @@ import chatmeCover from '../assets/projects/chatme.jpg'
 import burgerTheoryCover from '../assets/projects/burger-theory.jpg'
 import teamforgeCover from '../assets/projects/teamforge.jpg'
 import crimelinkCover from '../assets/projects/crimelink-analyzer.jpg'
+import ultraGymCover from '../assets/projects/ultra-gym.jpg'
 import petcareDesktopVideo from '../assets/projects/Petcare/DesktopApp.mp4'
 import petcareMobileVideo from '../assets/projects/Petcare/MobileApp.mp4'
 import petcareOwner from '../assets/projects/Petcare/User.webp'
@@ -173,5 +174,17 @@ export const projects: Project[] = [
       { kind: 'image', src: edulogPdfReport, title: 'PDF student report' },
       { kind: 'image', src: edulogAnalytics, title: 'Analytics & charts' },
     ],
+  },
+  {
+    id: 'ultra-gym',
+    name: 'ULTRA Gym Website',
+    tagline: 'Responsive gym website',
+    description:
+      'A responsive website for a gym with a bold, dark visual identity and sections for membership plans, facilities, programs and trainers.',
+    tech: ['React', 'Vite', 'Tailwind CSS'],
+    githubUrl: '',
+    liveUrl: 'https://gym-n4vc.vercel.app',
+    image: ultraGymCover,
+    repos: [{ label: 'View repository', url: 'https://github.com/LPK98/Gym' }],
   },
 ]

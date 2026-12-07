@@ -34,12 +34,38 @@ export const timeline: TimelineEntry[] = [
     ],
   },
   {
+    id: 'logicveda',
+    kind: 'Work',
+    icon: Briefcase,
+    role: 'Software Development Intern',
+    organization: 'LogicVeda',
+    period: '',
+    location: '',
+    summary:
+      'Contributed to StockRoom, an inventory management system for Greenkettle Pharmacy Group.',
+    highlights: [
+      'Coordinated project work and contributed to the system architecture',
+      'Worked on integration and the inventory management workflows',
+    ],
+  },
+  {
+    id: 'oasis-infobyte',
+    kind: 'Work',
+    icon: Briefcase,
+    role: 'Web Development & Designing Intern',
+    organization: 'OASIS INFOBYTE',
+    period: '',
+    location: '',
+    summary: 'Completed the Level 3 (Advanced) web development and design internship.',
+    highlights: [],
+  },
+  {
     id: 'ruhuna',
     kind: 'Education',
     icon: GraduationCap,
     role: 'Bachelor of Computer Science',
     organization: 'University of Ruhuna, Sri Lanka',
-    period: '', // e.g. '2022 – 2026'
+    period: '2023 – Present',
     location: '',
     summary:
       'Studying software engineering, algorithms, databases and human-computer interaction, and applying them in full-stack projects.',

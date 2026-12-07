@@ -71,7 +71,7 @@ export const skillGroups: SkillGroup[] = [
   {
     id: 'tools',
     title: 'Tools & Technologies',
-    description: 'Shipping, collaborating and designing.',
+    description: 'Shipping, collaborating, designing and working with AI.',
     skills: [
       { name: 'Git', logo: logo('git'), note: 'Version control' },
       { name: 'GitHub', logo: logo('github'), note: 'Code hosting' },
@@ -80,6 +80,10 @@ export const skillGroups: SkillGroup[] = [
       { name: 'Figma', logo: logo('figma'), note: 'Interface design' },
       { name: 'Postman', logo: logo('postman'), note: 'API testing' },
       { name: 'AWS', logo: logo('aws'), note: 'Cloud hosting' },
+      { name: 'ChatGPT', logo: logo('openai'), note: 'AI assistant' },
+      { name: 'Claude', logo: logo('claude'), note: 'AI assistant' },
+      // Simple Icons has no Leonardo AI icon, so leonardoai.svg is a plain monogram, not their logo.
+      { name: 'Leonardo AI', logo: logo('leonardoai'), note: 'AI image generation' },
     ],
   },
 ]

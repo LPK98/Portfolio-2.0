@@ -1,8 +1,9 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { CircleAlert, FileDown, MailCheck, Send } from 'lucide-react'
+import { CircleAlert, FileDown, MailCheck } from 'lucide-react'
 import { useState, type ChangeEvent, type FormEvent } from 'react'
 import { profile } from '../../data/profile'
 import { availableSocialLinks } from '../../data/socials'
+import { WhatsappIcon } from '../ui/BrandIcons'
 import { Reveal } from '../ui/Reveal'
 
 type FieldName = 'name' | 'email' | 'subject' | 'message'
@@ -175,8 +176,8 @@ export function Contact() {
               </div>
 
               <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
-                <button type="submit" className="btn btn-primary w-full sm:w-auto">
-                  <Send aria-hidden="true" className="size-4" />
+                <button type="submit" className="btn btn-whatsapp w-full sm:w-auto">
+                  <WhatsappIcon className="size-5" />
                   Send message
                 </button>
                 <p className="text-sm text-mist">Opens your WhatsApp with the message ready to send.</p>
