@@ -2,7 +2,9 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { navLinks, sectionIds } from '../../data/navigation'
+import { profile } from '../../data/profile'
 import { useActiveSection } from '../../hooks/useActiveSection'
+import { LinkedinIcon } from '../ui/BrandIcons'
 import { Logo } from '../ui/Logo'
 
 export function Navbar() {
@@ -70,6 +72,20 @@ export function Navbar() {
                 </li>
               )
             })}
+            {profile.linkedin && (
+              <li className="ml-2">
+                <a
+                  href={profile.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn (opens in a new tab)"
+                  title="LinkedIn"
+                  className="grid size-10 place-items-center rounded-full border border-lilac/25 bg-white/[0.03] text-mist transition-colors duration-300 hover:border-lilac hover:bg-violet/15 hover:text-white"
+                >
+                  <LinkedinIcon aria-hidden="true" className="size-[1.1rem]" />
+                </a>
+              </li>
+            )}
           </ul>
 
           <button
@@ -130,6 +146,18 @@ export function Navbar() {
                   </motion.li>
                 ))}
               </ul>
+              {profile.linkedin && (
+                <a
+                  href={profile.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setOpen(false)}
+                  className="mt-2 flex items-center gap-3 rounded-xl border-t border-white/[0.06] px-4 py-3.5 font-semibold text-mist transition-colors hover:bg-white/5 hover:text-white"
+                >
+                  <LinkedinIcon aria-hidden="true" className="size-5 text-lilac" />
+                  Connect on LinkedIn
+                </a>
+              )}
             </motion.div>
           )}
         </AnimatePresence>

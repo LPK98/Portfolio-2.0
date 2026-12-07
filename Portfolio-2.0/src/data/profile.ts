@@ -23,7 +23,7 @@ export const profile = {
   /** e.g. 'https://github.com/your-username' (empty = shown as "coming soon") */
   github: '',
   /** e.g. 'https://www.linkedin.com/in/your-profile' (empty = shown as "coming soon") */
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/lal-pushpakumaran',
 
   /** Downloadable CV. The file lives in /public; replace it there to update. */
   cv: {
